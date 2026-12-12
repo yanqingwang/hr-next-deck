@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Next 在场 · AI 选场景与落地</title>
+<meta name="description" content="HR × AI 线下 Meetup 分享材料：怎么选 AI 场景、怎么做第一个落地案例、跑通之后该谁做。">
+<style>
+  :root{
+    --green:#015E34;
+    --green-deep:#004B36;
+    --ink:#274D3B;
+    --paper:#FDF4E8;
+    --lgreen:#D7E894;
+    --gold:#FBC50D;
+    --line:#E4DED2;
+    --muted:#6E7176;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans CJK SC","Hiragino Sans GB","PingFang SC",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.75;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px;}
+
+  /* 封面 */
+  header{padding:84px 0 56px;border-bottom:1px solid var(--line);}
+  .brand{display:flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.06em;color:var(--green);font-weight:700;margin-bottom:40px;}
+  .brand span{color:var(--muted);font-weight:400;letter-spacing:.02em;}
+  h1{font-size:clamp(30px,6vw,52px);line-height:1.22;margin:0 0 20px;color:var(--green);letter-spacing:-.01em;}
+  .sub{font-size:clamp(16px,2.6vw,20px);color:var(--ink);margin:0 0 32px;max-width:34em;opacity:.9;}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted);}
+  .meta i{font-style:normal;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;}
+  .btns{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap;}
+  .btn{display:inline-block;padding:12px 22px;border-radius:6px;text-decoration:none;font-size:15px;font-weight:700;transition:.18s;}
+  .btn-p{background:var(--green);color:#fff;}
+  .btn-p:hover{background:var(--green-deep);}
+  .btn-s{border:1px solid var(--green);color:var(--green);}
+  .btn-s:hover{background:rgba(1,94,52,.06);}
+
+  /* 目录提示 */
+  .toc{padding:26px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);}
+  .toc b{color:var(--green);}
+
+  /* 幻灯片 */
+  main{padding:40px 0 20px;}
+  figure{margin:0 0 34px;}
+  figure img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,60,35,.06);}
+  figcaption{font-size:13px;color:var(--muted);padding:10px 2px 0;display:flex;gap:10px;align-items:baseline;}
+  figcaption b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--green);font-size:12px;min-width:2.4em;}
+  .note{margin:8px 0 40px;padding:18px 20px;background:#fff;border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:15px;}
+  .note b{color:var(--green);}
+
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:34px 0 60px;font-size:13px;color:var(--muted);}
+  footer a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(1,94,52,.3);}
+  @media(max-width:640px){
+    header{padding:52px 0 40px;}
+    .wrap{padding:0 16px;}
+    figure{margin-bottom:24px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">HR Next <span>/ 在场 · 城市深度 Meetup</span></div>
+    <h1>从在线到在场：<br>HR 怎么把 AI 真正用起来</h1>
+    <p class="sub">不是讨论 AI 有多强，而是找到 HR 工作中真正值得交给 Agent 的任务——以及怎么从第一个案例跑通，到跑通之后该谁做。</p>
+    <div class="meta">
+      <i>上海站 · Vol.1</i>
+      <i>HR × AI 线下 Meetup</i>
+      <i>10 人围坐 · 一个话题 · 深度对话</i>
+    </div>
+    <div class="btns">
+      <a class="btn btn-p" href="assets/hr-next-deck.pdf" target="_blank" rel="noopener">查看 PDF</a>
+      <a class="btn btn-s" href="assets/hr-next-deck.pptx" download>下载 PPTX</a>
+    </div>
+  </div>
+</header>
+
+<div class="toc">
+  <div class="wrap">
+    <b>内容</b>　怎么选场景（价值 × 风险）· 怎么做落地（五步与验证）· 第一个案例（试用期自动化）· Builder 角色 · 两类需求怎么分流
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+
+    <figure>
+      <img src="slides/slide-05.png" alt="价值风险四象限" loading="lazy">
+      <figcaption><b>01</b> 先问两个问题：值多少，错得起吗</figcaption>
+    </figure>
+    <div class="note">几乎所有的 HR 场景都能放进这张矩阵。<b>它的作用不是选出要做的，是先划掉不该做的。</b></div>
+
+    <figure>
+      <img src="slides/slide-06.png" alt="共享中心三类活" loading="lazy">
+      <figcaption><b>02</b> 共享服务中心的三类活，可做程度完全不同</figcaption>
+    </figure>
+    <div class="note">不是所有重复劳动都一样。按「采集 → 处理 → 流程推进」拆开看，<b>只有中间那段是 AI 的主战场</b>。</div>
+
+    <figure>
+      <img src="slides/slide-07.png" alt="ROI 排序" loading="lazy">
+      <figcaption><b>03</b> 选出来之后，再问一次：值不值得投</figcaption>
+    </figure>
+    <div class="note">价值高、风险低也可能很贵。<b>凡是投入代价大的，都要排到 ROI 算得清之后再动。</b></div>
+
+    <figure>
+      <img src="slides/slide-08.png" alt="五步方法与验证" loading="lazy">
+      <figcaption><b>04</b> 我们现在怎么做：先做成工具，再交给生产</figcaption>
+    </figure>
+    <div class="note">不追求一步到位建平台。<b>验证要验三类：数据准确性、边界条件、回写正确性。</b></div>
+
+    <figure>
+      <img src="slides/slide-09.png" alt="试用期自动化" loading="lazy">
+      <figcaption><b>05</b> 拆开看一个真实流程：试用期自动化</figcaption>
+    </figure>
+    <div class="note">人留在两头，中间的重复动作交给 AI。<b>每天 2 小时 → 半小时，已复制到马来西亚、菲律宾。</b></div>
+
+    <figure>
+      <img src="slides/slide-10.png" alt="Builder 角色" loading="lazy">
+      <figcaption><b>06</b> 需要一种新角色：Builder</figcaption>
+    </figure>
+    <div class="note">要让个人效率跑遍整个组织，<b>需要一种能把个人做法变成组织资产的人</b>。</div>
+
+    <figure>
+      <img src="slides/slide-11.png" alt="两类需求分流" loading="lazy">
+      <figcaption><b>07</b> 一个跑通了，接下来该谁做</figcaption>
+    </figure>
+    <div class="note">判据只有一条：<b>这件事错了，会不会影响别人？</b>不会就自己做，会就交给 Builder。</div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>本页为分享材料的网页版。<a href="assets/hr-next-deck.pdf" target="_blank" rel="noopener">完整 PDF（17 页）</a> · <a href="assets/hr-next-deck.pptx" download>PPTX 源文件</a></p>
+    <p>外部数据来源：Gartner（2026）、SHRM《The State of AI in HR 2026》、Deloitte《State of AI in the Enterprise 2026》、Microsoft《2026 Work Trend Index》、McKinsey《HR Monitor 2026》。</p>
+  </div>
+</footer>
+
+</body>
+</html>
