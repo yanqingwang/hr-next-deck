@@ -1,33 +1,28 @@
-# HR Next 在场 · AI 选场景与落地
+# 心和路 · HR 数字化手记 01
 
-HR × AI 线下 Meetup（上海站 Vol.1）的分享材料网页版。
+个人分享版网页：AI 落地，先做最外面那一层。
 
 公开访问：https://yanqingwang.github.io/hr-next-deck/
 
-## 内容
+## 内容（7 页）
 
-- 怎么选 AI 场景：价值 × 风险矩阵、ROI 排序
-- 怎么做落地：五步方法、验证要验什么
-- 第一个案例：试用期自动化（人留在两头）
-- 两类需求怎么分流：自己做 vs 交给 Builder
+1. 封面
+2. 一个反常识的判断：最难的 AI 项目，恰恰不需要 AI
+3. 怎么选：价值 × 风险
+4. 值不值得投：ROI 三档
+5. 怎么做：五步 + 验证三类
+6. 一个真实案例：试用期自动化
+7. 该谁做：自己做 vs Builder
 
 ## 文件
 
 | 路径 | 说明 |
 |---|---|
-| `index.html` | 站点首页 |
-| `assets/hr-next-deck.pdf` | 完整 PDF（17 页） |
-| `assets/hr-next-deck.pptx` | PPTX 源文件 |
-| `slides/slide-*.png` | 精选页面图（用于首页展示） |
+| `index.html` | 站点首页（个人品牌版） |
+| `assets/hr-next-deck.pdf` | 7 页 PDF |
+| `assets/hr-next-deck.pptx` | 7 页 PPTX |
+| `slides/slide-*.png` | 页面图 |
 
-## 本地预览
+## 品牌
 
-```bash
-python3 -m http.server 8000
-# 打开 http://localhost:8000
-```
-
-## 说明
-
-PPT 基于 HR Next 主 KV 风格模板制作，配色：深绿 `#015E34`、米色 `#FDF4E8`、浅绿 `#D7E894`、金黄 `#FBC50D`。
-模板自带的说明页（第 16–17 页）未在首页展示。
+心和路 / HEART & ROAD　·　主色 深绿 `#0F5132`、纸色 `#FBF7EF`、金 `#B8892B`
