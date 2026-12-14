@@ -1,10 +1,16 @@
-# 心和路 · HR 数字化手记 01
+# 心和路 · HR 数字化手记 01（HTML 演示版）
 
-个人分享版网页：AI 落地，先做最外面那一层。
+纯 HTML/CSS/JS 的 7 页演示，不含任何图片。
 
 公开访问：https://yanqingwang.github.io/hr-next-deck/
 
-## 内容（7 页）
+## 使用
+
+- 键盘：← → / PageUp PageDown / 空格 翻页；Home / End 跳首尾
+- 手机：左右滑动
+- 打印：浏览器打印可导出为 PDF（每页一张）
+
+## 页面
 
 1. 封面
 2. 一个反常识的判断：最难的 AI 项目，恰恰不需要 AI
@@ -14,15 +20,7 @@
 6. 一个真实案例：试用期自动化
 7. 该谁做：自己做 vs Builder
 
-## 文件
+## 说明
 
-| 路径 | 说明 |
-|---|---|
-| `index.html` | 站点首页（个人品牌版） |
-| `assets/hr-next-deck.pdf` | 7 页 PDF |
-| `assets/hr-next-deck.pptx` | 7 页 PPTX |
-| `slides/slide-*.png` | 页面图 |
-
-## 品牌
-
-心和路 / HEART & ROAD　·　主色 深绿 `#0F5132`、纸色 `#FBF7EF`、金 `#B8892B`
+- 无图片依赖；配色 深绿 `#0F5132` / 纸色 `#FBF7EF` / 金 `#B8892B`
+- 字号与版面按 1280×720 设计，运行时等比缩放适配屏幕
